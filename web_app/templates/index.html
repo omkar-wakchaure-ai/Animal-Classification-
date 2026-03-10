@@ -1,0 +1,26 @@
+<div class="container">
+
+    <div class="upload-section">
+        <h1>Cattle & Buffalo Classifier</h1>
+        <p>Upload a real-world image to predict the animal type</p>
+
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="file" required>
+            <button type="submit">Predict Animal</button>
+        </form>
+    </div>
+
+    {% if prediction %}
+    <div class="result-section" id="result">
+        <hr>
+
+        <h2>Result: <span class="highlight">{{ prediction }}</span></h2>
+        <p>Confidence Score: {{ confidence }}%</p>
+
+        <img src="{{ image_path }}" class="result-img">
+    </div>
+    {% endif %}
+
+</div>
+
+<canvas id="confetti"></canvas>
