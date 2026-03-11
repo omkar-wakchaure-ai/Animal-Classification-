@@ -1,48 +1,121 @@
 body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg,#1d2671,#c33764);
-    min-height:100vh;
-    margin:0;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+
+margin:0;
+font-family:Arial;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(135deg,#4e2a84,#d72660);
 }
+
+/* Main box */
 
 .container{
-    backdrop-filter: blur(15px);
-    background: rgba(255,255,255,0.15);
-    padding:40px;
-    width:450px;
-    border-radius:15px;
-    text-align:center;
-    color:white;
-    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+
+background:rgba(255,255,255,0.15);
+
+padding:45px;
+
+width:450px;
+
+border-radius:18px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 25px 60px rgba(0,0,0,0.45);
 }
 
-.upload-section{
-    margin-bottom:20px;
+/* File input bigger */
+
+.file-input{
+
+margin-top:10px;
+
+font-size:16px;
+
+padding:10px;
 }
+
+/* Button */
 
 button{
-    background:linear-gradient(45deg,#00c6ff,#0072ff);
-    border:none;
-    padding:12px 25px;
-    border-radius:8px;
-    color:white;
-    cursor:pointer;
+
+margin-top:18px;
+
+padding:14px;
+
+width:100%;
+
+border:none;
+
+border-radius:10px;
+
+font-size:16px;
+
+background:linear-gradient(90deg,#00c6ff,#0072ff);
+
+color:white;
+
+cursor:pointer;
 }
 
-.result-section{
-    margin-top:25px;
+/* Result box shadow */
+
+.result-box{
+
+margin-top:20px;
+
+padding:15px;
+
+border-radius:10px;
+
+background:rgba(0,0,0,0.25);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.4);
 }
+
+/* Uploaded image */
 
 .result-img{
-    margin-top:15px;
-    width:250px;
-    border-radius:10px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+
+margin-top:15px;
+
+width:260px;
+
+border-radius:10px;
 }
 
-.highlight{
-    color:#00ffae;
+/* Side images */
+
+.side-image{
+
+position:absolute;
+
+top:50%;
+
+transform:translateY(-50%);
+
+width:450px;
+
+filter:drop-shadow(0 25px 40px rgba(0,0,0,0.5));
+}
+
+/* Left buffalo */
+
+.left-img{
+
+left:40px;
+}
+
+/* Right cow */
+
+.right-img{
+
+right:40px;
 }

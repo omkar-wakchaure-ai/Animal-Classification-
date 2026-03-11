@@ -1,26 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Cattle & Buffalo Classifier</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<!-- Confetti library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+<!-- LEFT BUFFALO IMAGE -->
+<img src="{{ url_for('static', filename='images/buffalo.png') }}" class="side-image left-img">
+
 <div class="container">
 
-    <div class="upload-section">
-        <h1>Cattle & Buffalo Classifier</h1>
-        <p>Upload a real-world image to predict the animal type</p>
+<h1>Cattle & Buffalo Classifier</h1>
 
-        <form method="POST" enctype="multipart/form-data">
-            <input type="file" name="file" required>
-            <button type="submit">Predict Animal</button>
-        </form>
-    </div>
+<p>Upload a real-world image to predict the animal type</p>
 
-    {% if prediction %}
-    <div class="result-section" id="result">
-        <hr>
+<form method="POST" enctype="multipart/form-data">
 
-        <h2>Result: <span class="highlight">{{ prediction }}</span></h2>
-        <p>Confidence Score: {{ confidence }}%</p>
+<input type="file" name="file" class="file-input">
 
-        <img src="{{ image_path }}" class="result-img">
-    </div>
-    {% endif %}
+<button type="submit">Predict Animal</button>
+
+</form>
+
+{% if prediction %}
+
+<hr>
+
+<div class="result-box">
+
+<h2>Result: {{ prediction }}</h2>
+
+<p>Confidence: {{ confidence }}%</p>
+
+<img src="{{ image_path }}" class="result-img">
 
 </div>
 
-<canvas id="confetti"></canvas>
+<script>
+
+/* Firecracker effect */
+
+confetti({
+particleCount:150,
+spread:120,
+origin:{y:0.6}
+});
+
+</script>
+
+{% endif %}
+
+</div>
+
+<!-- RIGHT IMAGE -->
+<img src="{{ url_for('static', filename='images/cattle.png') }}" class="side-image right-img">
+
+</body>
+</html>
+
+
